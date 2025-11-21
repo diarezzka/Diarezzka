@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ritmo Circadiano y Sueño</title>
+<style>
+body { font-family: Arial, sans-serif; background: #f0f4ff; padding: 20px; }
+.container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 10px; }
+h1 { text-align: center; color: #333; }
+button { width: 100%; padding: 12px; margin-top: 10px; font-size: 16px; cursor: pointer; border-radius: 8px; border: none; background: #4a6cff; color: white; }
+.result { margin-top: 20px; background: #e9eeff; padding: 15px; border-radius: 8px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Ritmo Circadiano y Luz Azul</h1>
+<p>Haz clic para ver la explicación del efecto de la luz azul.</p>
+<button onclick="mostrar()">Ver explicación</button>
+<div id="info" class="result" style="display:none;"></div>
+</div>
+
+<script>
+function mostrar() {
+document.getElementById("info").style.display = "block";
+document.getElementById("info").innerHTML =
+"📱 La luz azul de las pantallas inhibe la melatonina, una hormona clave para dormir.<br><br>" +
+"🌙 Esto hace que tu cerebro crea que aún es de día, retrasando el sueño.<br><br>" +
+"💡 Limita pantallas 1 hora antes de dormir para mejorar tu descanso.";
+}
+</script>
+</body>
+</html>
